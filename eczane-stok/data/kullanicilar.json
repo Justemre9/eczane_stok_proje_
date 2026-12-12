@@ -1,0 +1,8 @@
+[
+    {
+        "id": 1,
+        "kullanici_adi": "eczaci",
+        "ad": "Demo Eczacı",
+        "parola_hash": "$2y$10$wMemVZL86vRdKWb96m1/YeGQJzzaJgqbssXXWVt.zUA4NR3anGS0G"
+    }
+]
