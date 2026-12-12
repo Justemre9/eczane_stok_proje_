@@ -1,0 +1,12 @@
+# Gizli yapılandırmalar (projede şu an yok, ileride eklenirse yüklenmesin)
+.env
+.env.*
+
+# Yarım kalmış JSON yazma işlemlerinin geçici dosyaları
+data/*.tmp
+
+# Editör ve işletim sistemi dosyaları
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

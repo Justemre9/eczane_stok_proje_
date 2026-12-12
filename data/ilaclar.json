@@ -110,19 +110,5 @@
         "son_kullanma": "2027-02-28",
         "olusturma": "2026-12-04T14:30:00+03:00",
         "guncelleme": "2026-12-04T14:30:00+03:00"
-    },
-    {
-        "id": "ilc_cf217f3df004",
-        "ad": "parasemonol",
-        "etken_madde": "melotının",
-        "barkod": "2323423423423",
-        "kategori": "Ağrı kesici",
-        "recete_turu": "Reçetesiz",
-        "stok": 7,
-        "kritik_stok": 5,
-        "fiyat": 121,
-        "son_kullanma": "2026-12-12",
-        "olusturma": "2026-12-12T18:20:14+03:00",
-        "guncelleme": "2026-12-12T18:20:14+03:00"
     }
 ]
